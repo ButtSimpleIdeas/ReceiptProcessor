@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReceiptProcessor — Privacy Policy</title>
+<style>
+body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+h1 { color: #1a1a1a; border-bottom: 2px solid #1a1a1a; padding-bottom: 10px; }
+h2 { color: #444; margin-top: 30px; }
+p { margin: 12px 0; }
+ul { margin: 12px 0; padding-left: 24px; }
+li { margin: 6px 0; }
+.footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ccc; font-size: 0.9em; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p><strong>ReceiptProcessor</strong></p>
+<p><strong>Effective Date:</strong> June 6, 2026</p>
+<p><strong>Operator:</strong> A Lot Matters, LLC</p>
+
+<h2>1. Overview</h2>
+<p>This Privacy Policy describes how the ReceiptProcessor application ("Software"), developed and operated by A Lot Matters, LLC ("Company," "we," "us"), handles data. This Software is an internal business tool and is not available to the general public.</p>
+
+<h2>2. Data We Collect and Process</h2>
+<p>The Software processes the following categories of data for internal accounting purposes:</p>
+<ul>
+<li><strong>Receipt images and extracted data</strong> — Scanned or photographed receipts, including vendor names, transaction dates, totals, and account classifications</li>
+<li><strong>QuickBooks Online (QBO) transaction data</strong> — Transaction IDs, vendor names, amounts, and dates retrieved from the Company's QBO account via the Intuit API</li>
+<li><strong>Application audit logs</strong> — Operational logs recording user actions within the Software (e.g., receipt processing, save operations, QBO queries). Logs include vendor names, transaction amounts, filenames, and timestamps</li>
+</ul>
+
+<h2>3. How We Use Data</h2>
+<p>Data is used exclusively for:</p>
+<ul>
+<li>Automated receipt processing and classification</li>
+<li>Matching receipts to corresponding QBO transactions</li>
+<li>Generating processed receipt files for company accounting records</li>
+<li>Application auditing and troubleshooting</li>
+</ul>
+
+<h2>4. Data Storage and Transmission</h2>
+<ul>
+<li>Receipt data is processed <strong>locally</strong> on Company infrastructure</li>
+<li>Data is transmitted to <strong>QuickBooks Online (Intuit)</strong> solely for transaction matching via OAuth2 API</li>
+<li>No data is transmitted to any other third-party service</li>
+<li>Audit logs are stored locally on Company infrastructure</li>
+<li>No personal employee data (names, emails, SSNs, etc.) is collected or stored by the Software</li>
+</ul>
+
+<h2>5. Third-Party Services</h2>
+<p>The Software integrates with one third-party service:</p>
+<ul>
+<li><strong>QuickBooks Online (Intuit)</strong> — Used for transaction matching and attachment. Data shared with Intuit is limited to receipt metadata (vendor, date, amount) and receipt file attachments. Intuit's privacy policy applies to data held in QBO: <a href="https://www.intuit.com/privacy/">https://www.intuit.com/privacy/</a></li>
+</ul>
+<p>The Software does not use any analytics, telemetry, advertising, or additional third-party data collection services.</p>
+
+<h2>6. Credential and Token Storage</h2>
+<p>The Software stores the following authentication materials locally on Company infrastructure:</p>
+<ul>
+<li><strong>OAuth credentials</strong> (client ID and client secret) — stored in plaintext configuration files, used solely to initiate OAuth2 authorization flows with Intuit</li>
+<li><strong>Session tokens</strong> (access token and refresh token) — stored locally after successful OAuth2 authorization. Access tokens are encrypted by Intuit's JWE format. Refresh tokens are stored in plaintext. Tokens are used exclusively for authenticated API calls to QuickBooks Online</li>
+</ul>
+<p>Access to these files is restricted to authorized Company personnel through Company IT security policies. Credentials and tokens are not transmitted to any party other than Intuit's OAuth2 and QBO API endpoints.</p>
+
+<h2>7. Data Retention</h2>
+<p>Processed receipts and audit logs are retained on Company infrastructure in accordance with the Company's internal document retention policy. Users may request deletion of audit logs by contacting the Company.</p>
+
+<h2>8. Data Security</h2>
+<p>The Software operates within the Company's internal network and is subject to the Company's existing IT security policies. Access to the Software is restricted to authorized Company personnel. All API communication with Intuit uses HTTPS encryption.</p>
+
+<h2>9. Employee Rights</h2>
+<p>As an internal Company tool, the Software processes company financial data — not individual employee personal data. Employees with questions about data handling may contact the Company at the address below.</p>
+
+<h2>10. Changes to This Policy</h2>
+<p>The Company may update this Privacy Policy from time to time. Changes will be communicated to authorized users of the Software.</p>
+
+<h2>11. Contact</h2>
+<p>For questions regarding this Privacy Policy, contact:<br>
+A Lot Matters, LLC<br>
+Email: garrymercaldi@hotmail.com</p>
+
+<div class="footer">
+<p>© 2026 A Lot Matters, LLC. All rights reserved.</p>
+</div>
+
+</body>
+</html>
